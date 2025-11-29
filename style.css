@@ -639,14 +639,15 @@ h4 {
         linear-gradient(
             to bottom,
             #77429a 10%,   
-            #e8e8e8 100%   /),
+            #e8e8e8 100%   /* solid white */
+        ),
         url("Group.png");
 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
-
+    /* MAGIC LINE → image + gradient merge hogay */
     background-blend-mode: overlay;
 
     height: 200px;
@@ -664,6 +665,7 @@ h4 {
   font-family: "Poppins", sans-serif;
   font-weight: 600;
   font-size: 31px;
+  color: #ffffff; /* navy blue */
   text-align: center;
   margin: 0;
   line-height: 1.1;
@@ -677,7 +679,7 @@ h4 {
   font-style: italic;
   font-weight: 400;
   font-size: 31px;
-  color: #ffffff; 
+  color: #ffffff; /* purple */
   margin-top: -90px;
   margin-left: 10px;
 }
@@ -700,7 +702,7 @@ h4 {
 .footer {
   padding: 40px 50px 20px;
   font-family: Arial, sans-serif;
-  color: #ffffff; 
+  color: #ffffff; /* dark purple */
 }
 
 .footer-container {
@@ -771,7 +773,7 @@ h4 {
 }
 
 .ahmed {
-    background: #e6d6ff; 
+    background: #e6d6ff; /* Light purple */
     padding: 12px 0;
     margin-top: 25px;
 }
@@ -791,7 +793,7 @@ h4 {
 .footer-center p {
     margin: 0;
     font-size: 14px;
-    color: #6a5d89; 
+    color: #6a5d89; /* Soft grey-purple */
 }
 
 .footer-right img {
@@ -805,6 +807,7 @@ h4 {
     opacity: 0.7;
 }
 
+/* Mobile responsive */
 @media (max-width: 600px) {
     .footer-container {
         flex-direction: column;
